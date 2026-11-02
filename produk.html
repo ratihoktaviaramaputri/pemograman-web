@@ -26,66 +26,92 @@
     <h2 class="section-title"><b>Portofolio & Karya Unggulan kami</b> </h2>
     <p class="section-subtitle">Beberapa proyek digital yang telah kami selesaikan untuk klien UMKM</p>
 
-    <!-- Menampilkan Gambar Mockup (Gunakan Gambar yang ada difolder komputer anda)-->
-<p class="section-subtitle">
-     <img src="mockup.jpg" alt="Mockup Desain Landing Page Agensi" width="450">
-     <br>
-     <em>Gambar 1: Desain landing Page Responsif untuk UMKM Lokal </em>
-</p>
-<!-- Menampilkan Vidio Youtube Profile agensi -->
-<p>
-<h3> vidio profile bisnis kami:</h3>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/T_Z7lTRVMi0?si=fxuu9pTme5sJR9v3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</p>
+    <div class="card-grid">
+        <article class="card">
+            <img src="mockup.jpg" alt="Mockup Desain Landing Page Agensi" class="card-img">
+            <div class="card-body">
+                <h3 class="card-title">Landing Page UMKM Lokal</h3>
+                <p class="card-text">Desain landing Page Responsif untuk UMKM Lokal</p>
+            </div>
+        </article>
+  
+<article class="card">
+    <div class="vidio-container">
+        <iframe src="https://www.youtube.com/embed/T_Z7lTRVMi0?si=fxuu9pTme5sJR9v3" title="YouTube video player" allowfullscreen></iframe>
+    </div>
+    <div class="card-body">
+        <h3 class="card-title">vidio Profil Bisnis</h3>
+        <p class="card-text">Saksikan vidio pengenalan profil studio dan Alur Kerja profesional tim kreatif kami</p>
+    </div>
+</article>
+</div>
+
 </section> 
-<hr>
 
-<section>
-    <h2>Paket layanan & harga jasa kreatif </h2>
-    <p> Pilih paket terbaik sesuai kebutuhan bisnis digital anda</p>
+<section class="section">
+    <h2 class="section-title">Paket layanan & harga jasa kreatif </h2>
+    <p class="section-subtitle"> Pilih paket terbaik sesuai kebutuhan bisnis digital anda</p>
 
-    <table border="1" cellpadding="8" cellspacing="0">
-        <thead>
-            <tr bgcolor="#008080">
-                <!-- Judul Tabel menggunakan Colspan agar memanjang di 4 kolom -->
-                 <th colspan="4"><font color="white" > DAFTAR HARGA JASA DIGITAL</font></th>
-            </tr>
-            <tr>
-                <th>Kategori layanan</th>
-                <th>Nama Paket</th>
-                <th>fasilitas utama</th>
-                <th>Estimasi Biaya</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <!-- Kategori web menghubungkan 2 bAris vertikal menggunakan rowspan -->
-                 <td rowspan="2"><b>Desain & web</b></td>
-                 <td>Landing page silver</td>
-                 <td>1 halaman, kotak form, integrasi cht</td>
-                 <td>Rp. 1.500.000</td>
-            </tr>
-            <tr>
-                <td>Website Bisnis Gold</td>
-                <td>5 halaman, SEO Dasar, galeri Produk Dinamis
-                <td>Rp. 3.500.000</td>
-
-            </tr>
-            <tr>
-                <td rowspan="2"><b>Conten creator</b></td>
-                <td>Sosmed bronze</td>
-                <td>12 konten feed, copywriting dasar</td>
-                <td>Rp 1000.000</td>
-            </tr>
-            <tr>
-                <td>Sosmed premium</td>
-                <td>30 konten feed + reels, Riset Hastag, Admin Sosmed</td>
-                <td> Rp 2.500.000</td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="card-grid">
+        <article class="card pricing-card">
+            <div class="card-body">
+                <span class="badge">Web Development</span> 
+                <h3 class="card-title">Landing Page Silver</h3> 
+                <p class="card-price">Rp. 1.500.000</p>
+                <ul class="card-features">
+                    <li>1 Halaman Web Responsif</li>
+                    <li>Formulir Kontak Pemesanan</li>
+                    <li>Integrasi chat Whatsapp</li>
+            </ul>
+            <a href="kontak.html" class="btn-primary">Pesan paket</a>
+            </div>
+        </article>
+        <article class="card pricing-card featured">
+            <div class="card-body">
+                <span class="badge badge-featured">Web Development</span> 
+                <h3 class="card-title">Web Bisnis Gold</h3> 
+                <p class="card-price">Rp. 3.500.000</p>
+                <ul class="card-features">
+                    <li>5 Halaman Web premium</li>
+                    <li>Optimalisasi SEO</li>
+                    <li>Galeri Produk Dinamis</li>
+            </ul>
+            <a href="kontak.html" class="btn-primary">Pesan paket</a>
+            </div>
+        </article>
+        </div>
+        <br>
+        <div class="card-grid">
+        <article class="card pricing-card">
+            <div class="card-body">
+                <span class="badge">Content creator</span> 
+                <h3 class="card-title">Sosmed Bronze</h3> 
+                <p class="card-price">Rp. 1.000.000</p>
+                <ul class="card-features">
+                    <li> 12 Konten feed</li>
+                    <li>copywriting Dasar</li>
+                    <li>Galeri Produk Dinamis</li>
+            </ul>
+            <a href="kontak.html" class="btn-primary">Pesan paket</a>
+            </div>
+        </article>
+        <article class="card pricing-card">
+            <div class="card-body">
+                <span class="badge">Content creator</span> 
+                <h3 class="card-title">Sosmed Premium</h3> 
+                <p class="card-price">Rp. 2. 500.000</p>
+                <ul class="card-features">
+                    <li> 30 Konten feed + reels</li>
+                    <li>copywriting Dasar</li>
+                    <li>Riset Hastag & copywriting</li>
+                    <li>Admin Kelola Sosmed</li>
+            </ul>
+            <a href="kontak.html" class="btn-primary">Pesan paket</a>
+            </div>
+        </article>
+    </div>
+    <br>
 </section>
-<hr>
 
   </section>
 </main>
