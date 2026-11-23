@@ -257,6 +257,25 @@ footer {
     font-size: 0.85rem;
 }
 
+/* WADAH DUA KOLOM (Layout form & info studio) */
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* KOLOM KIRI: KARTU FORMULIR PEMESANAN */
+.contact-form-card{
+    flex: 2 1 500px;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+}
+
+/* Penataan fieldset & Legend */
 .form-fieldset {
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -272,6 +291,43 @@ footer {
    font-size: 1. 05rem;
 }
 
+/* grup form & label */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+    margin-bottom: 6px;
+}
+
+.required {
+    color: #e53935;
+    font-weight: bold;
+}
+
+
+/* Penataan input text, select, Date, dan textarea */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--secondary-color);
+    transition: var(--transition-fast);
+}
+
 /* PENATAAN RADIO DAN CHECKBOX */
 
 .radio-group, .checkbox-group{
@@ -283,6 +339,21 @@ footer {
     margin-right: 20px;
     cursor: pointer;
     font-size: 0. 95rem;
+    color: var(--secondary-color);
+}
+
+.checkbox-item {
+    display: inline-block;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+}
+
+.inline-label input,
+.checkbox-item input {
+    margin-right: 6px;
+    cursor: pointer;
 }
 
 .checkbox-group-item{
@@ -292,12 +363,12 @@ footer {
     font-size: 0. 95rem;
 }
 
-/* TOMBOL AKSI */
+/* TOMBOL AKSI (lirim & reset) */
 
 .form-actions{
     display: flex;
     gap: 15px;
-    margin-top: 15px;
+    margin-top: 20px;
 }
 
 .btn.secondary{
@@ -308,18 +379,61 @@ footer {
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
+    font-size: 0.95rem;
     transition: var(--transition-fast);
 }
 
-.btn-primary:hover{
+.btn-secondary:hover{
     background-color: #d0d0d0;
 }
 
+/* KOLOM KANAN: KARTU INFORMASI STUDIO & PETA */
+
+.contact-info-card{
+    flex: 1 1 320px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-info-card h3{
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 8px;
+}
+
+.info-intro{
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    opacity: 0.95;
+    line-height: 1.5;
+}
+
+.info-item{
+    margin-bottom: 18px;
+}
+
+.info-item strong{
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: 0.9rem;
+    margin: 0;
+    opacity: 0.92;
+    line-height: 1.5;
+}
 /* WADAH GOOGLE MAPS RESPONSIF */
 
 .map-container{
     border-radius: 8px;
     overflow: hidden;
-    margin-top: 8px;
-    box-shadow: 0 2px 6px rgba (0, 0, 0,0.15);
+    margin-top: 10px;
+    box-shadow: 0 2px 6px rgba (0, 0, 0, 0.2);
+    line-height: 0;
 }
