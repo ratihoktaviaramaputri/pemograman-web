@@ -9,7 +9,7 @@
     --text-muted: #666666;
     --border-color: #E0E0E0;
     --shadow-soft: 0 4px 12px rgba(0,0,0,0.08);
-    --shadow-hover: 0 80x 24px rgba(0,0,0,0.15);
+    --shadow-hover: 0 8x 24px rgba(0,0,0,0.15);
     --transition-fast: all 0.3s ease;
 
 
@@ -360,7 +360,7 @@ footer {
     display: block;
     margin-bottom: 8px;
     cursor: pointer;
-    font-size: 0. 95rem;
+    font-size: 0.95rem;
 }
 
 /* TOMBOL AKSI (lirim & reset) */
@@ -371,7 +371,7 @@ footer {
     margin-top: 20px;
 }
 
-.btn.secondary{
+.btn-secondary{
     background-color: #E0E0E0;
     color: #333333;
     border: none;
@@ -428,12 +428,61 @@ footer {
     opacity: 0.92;
     line-height: 1.5;
 }
-/* WADAH GOOGLE MAPS RESPONSIF */
 
+/* WADAH GOOGLE MAPS RESPONSIF */
 .map-container{
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
     box-shadow: 0 2px 6px rgba (0, 0, 0, 0.2);
     line-height: 0;
+}
+
+/* PENATAAN INPUT DINAMIS PADA HALAMAN KONTAK */
+.dynamic-input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.input-dynamic {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* TOMBOL TAMBAH LINK */
+.btn-tambah {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px dashed #2e7d32;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.btn-tambah:hover {
+    background-color: #c8e6c9;
+}
+
+/* TOMBOL HAPUS BARIS */
+.btn-hapus{
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-hapus:hover{
+    background-color: #ffcdd2;
 }

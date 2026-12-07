@@ -26,7 +26,7 @@
             <h2 class="section-title"> Formulir pemesanan jasa & layanan pelanggan</h2>
             <p class="section-subtitle">Silahkan isi formulir dibawah ini untuk mengajukan pemesanan paket jasa atau
                 berkonsultasi dengan tim ahli kami.</p>
-            <div class="contact-wraapper">
+            <div class="contact-wrapper">
                 <div class="contact-form-card">
                     <form action="#" method="post">
 
@@ -36,13 +36,13 @@
                             <div class="form-group">
                                 <label for="nama_lengkap">Nama Lengkap / Instansi <span class="required">*</span>
                                     :</label><br>
-                                <input type="text" name="nama_lengkap" id="mama_lengkap"
+                                <input type="text" name="nama_lengkap" id="nama_lengkap"
                                     placeholder="Contoh : Ratih Oktavia" size="40" required>
                             </div>
                             <div class="form-group">
                                 <label for="email_pemesan">Alamat Email Aktif:<span
                                         class="required">*</span></label><br>
-                                <input type="email" name="email_pemesan" id="Email_Pemesan"
+                                <input type="email" name="email_pemesan" id="email_Pemesan"
                                     placeholder="nama@domain.com" size="40" required>
                             </div>
                             <div class="form-group">
@@ -53,11 +53,11 @@
                             <div class="form-group">
                                 <label>Tipe Kategori Klien :</label>
                                 <div class="radio-group">
-                                    <label for="inline-label">
+                                   <label class="inline-label">
                                         <input type="radio" id="kategori_personal" name="tipe_klien" value="Personal"
                                             checked> perorangan/UMKM
                                     </label>
-                                    <label for="inline-label">
+                                    <label class="inline-label">
 
                                         <input type="radio" name="tipe_klien" id="kategori_korporat"
                                             value="korporat">Perusahaan / Instansi Pemerintah
@@ -72,9 +72,9 @@
                         <fieldset class="form-fieldset">
                             <legend><b>2. Rincian Pemesanan Jasa Digital</b></legend><br>
                             <div class="form-group">
-                                <label for="Pilih_paket"> Pilih paket Layanan (Lihat Katalog Dihalaman
+                                <label for="pilih_paket"> Pilih paket Layanan (Lihat Katalog Dihalaman
                                     Produk):<span class="required">*</span></label><br>
-                                <select name="pilih_paket" id="pilih paket">
+                                <select name="pilih_paket" id="pilih_paket">
                                     <option value="">-- Pilih paket jasa --</option>
                                     <option value="silver">Paket Silver Branding (Rp. 1. 500.000)</option>
                                     <option value="Gold">Paket Gold Web Development (Rp. 3.000.000)</option>
@@ -83,12 +83,26 @@
                                     <option value="custon">Consultasi Customer Project</option>
                                 </select>
                             </div>
+
+                            <div class="form-group">
+                                <label>Link Website Acuan / Referensi Desain Anda:</label>
+                                <p style="font-size: 0.85rem; color: #666; margin-bottom: 8px;">
+                                    Punya conto Website yang Anda sukai? Klik tombol tambah jika memiliki lebih dari 1 tautan acuan.
+                                </p>
+                                <!-- WADAH PENAMPUNG ELEMEN INPUTAN YANG DITAMBAHKAN JS -->
+                                 <div id="wadah-referensi">
+                                    <div class="dynamic-input-row" id="referensi-row-1">
+                                        <input type="url" name="referensi_link[]" placeholder="[link bermasalah akan dihapus]" class="input-dynamic">
+                                    </div>
+                                 </div>
+                                 <button type="button" class="btn-tambah" onclick="tambahInputLink()">Tambah Link Acuan Lain</button>
+                            </div>
                             <div class="form-group">
                                 <label>Layanan Tambahan (Add-Ons):</label>
                                 <div class="checkbox-group">
                                     <label class="checkbox-item">
 
-                                        <input type="Checkbox" name="addons[]" id="SEO optimization">Optimasi SEO
+                                        <input type="Checkbox" name="addons[]" id="addon_seo" value="SEO_Optimization">Optimasi SEO
                                         On-Page (+ Rp. 500.000)
                                     </label>
                                     <label class="checkbox-item">
@@ -108,13 +122,13 @@
                                 <label for="target_selesai">Estimasi Target Selesai</label><br>
                                 <input type="date" id="target_selesai" name="target_selesai">
                             </div>
-                            <div>
+                            <div class="form-group">
                                 <label for="detail_pesanan">Deskripsi / Catatan Khusus Proyek:</label><br>
                                 <textarea name="detail_pesanan" id="detail_pesanan" rows="6" cols="50"
                                     placeholder="Tuliskan Gambaran Singkat Mengenai Proyek Yang anda Inginkan ..."></textarea>
                             </div>
                         </fieldset>
-                        <div class="form-action">
+                        <div class="form-actions">
                             <button type="submit" class="btn-primary"><b>Kirim Pemesanan sekarang</b></button>
                             <button type="reset" class="btn-primary">Bersihkan Formulir</button>
                         </div>
@@ -135,7 +149,7 @@
                             Selatan <br> 
                         </p>
                     </div>
-                    <div class="info_item">
+                    <div class="info-item">
                         <strong>✉️ Email Resmi:</strong>
                         <p>info@digicraftstudio.poliban.ac.id</p>
                     </div>
@@ -167,8 +181,7 @@
             <p>&copy; 2026 Poliban Digicraft studio - Hak Cipta Dilindungi undang-undang. </p>
         </div>
     </footer>
-
-
+    <script src="script.js"></script>
 </body>
 
 </html>
